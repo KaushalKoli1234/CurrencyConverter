@@ -1,0 +1,4 @@
+com\currencyconverter\controller\CurrencyController.class
+com\currencyconverter\model\ExchangeRateResponse.class
+com\currencyconverter\service\ExchangeRateService.class
+com\currencyconverter\CurrencyConverterApplication.class
